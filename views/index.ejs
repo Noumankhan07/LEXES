@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEXES - Virtual Assistant</title>
+    <meta name="description" content="LEXES – An AI-powered virtual assistant with voice recognition and chatbot capabilities.">
+    <link rel="shortcut icon" href="ironavt.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<body>
+    <div class="lexes-wrapper">
+
+
+        <!-- 2. TITLE -->
+        <h1 class="lexes-title">L E X E S</h1>
+
+        <!-- 3. SUBTITLE -->
+        <p class="lexes-subtitle">I'm a Virtual Assistant LEXES, How may I help you?</p>
+
+        <!-- DIVIDER -->
+        <div class="divider"></div>
+
+        <!-- 4. VOICE SECTION -->
+        <div class="voice-section">
+            <div class="mic-bar" id="mic-bar">
+                <button class="talk" id="talk-btn" aria-label="Start voice recognition">
+                    <i class="fas fa-microphone-alt"></i>
+                </button>
+                <span class="voice-status" id="voice-status">Click here to speak</span>
+            </div>
+        </div>
+
+        <!-- DIVIDER -->
+        <div class="divider"></div>
+
+        <!-- 5. CHATBOT SECTION -->
+        <div class="chatbot-section">
+            <h2 class="chatbot-label">C H A T B O T</h2>
+
+            <!-- 6-7. Input + Send -->
+            <div class="input-row">
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                    onkeydown="if(event.key==='Enter') sendMessage()"
+                >
+                <button id="send-btn" onclick="sendMessage()">Send</button>
+            </div>
+
+            <!-- Chat messages -->
+            <div id="chat-container"></div>
+        </div>
+
+    </div>
+
+    <script src="app.js?v=2"></script>
+</body>
+
+</html>
